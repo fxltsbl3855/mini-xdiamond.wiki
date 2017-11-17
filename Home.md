@@ -11,3 +11,16 @@
 `
 
 ## 2 项目中配置spring文件
+
+
+## 3 项目中使用
+`
+		Integer vv = XDConfigUtil.get("task.interval",Integer.class);
+		Integer vv2 = XDConfigUtil.get("task.interval",Integer.class,15);
+
+		Double dd =  XDConfigUtil.get("localkey1",Double.class);
+		Double dd2 =  XDConfigUtil.get("localkey1",Double.class,0D);
+
+		String aa = XDConfigUtil.get("log.level");
+		String aa2 = XDConfigUtil.get("log.level","");
+`
