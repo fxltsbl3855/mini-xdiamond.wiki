@@ -16,7 +16,6 @@
 ## 3 项目中使用
 
 `
-
 		Integer vv = XDConfigUtil.get("task.interval",Integer.class);
 		Integer vv2 = XDConfigUtil.get("task.interval",Integer.class,15);
 
