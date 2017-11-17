@@ -11,7 +11,7 @@
 `
 
 ## 2 项目中配置spring文件
-
+![接入截图](https://github.com/fxltsbl3855/xdiamond/blob/master/img/%E4%BB%A3%E7%A0%81%E6%8E%A5%E5%85%A5%E6%88%AA%E5%9B%BE.png)
 
 ## 3 项目中使用
 `
