@@ -3,8 +3,11 @@
 
 `
         <dependency>
+
             <groupId>io.github.hengyunabc.xdiamond</groupId>
+
             <artifactId>xdiamond-client</artifactId>
+
             <version>1.0.4</version>
         </dependency>
 `
