@@ -2,10 +2,11 @@
 ## 1 项目pom.xml中加入client依赖：
 
 `
-<dependency><br>
-            <groupId>io.github.hengyunabc.xdiamond</groupId><br>
-            <artifactId>xdiamond-client</artifactId><br>
-            <version>1.0.4</version><br>
+<dependency>\r\n
+
+            <groupId>io.github.hengyunabc.xdiamond</groupId>
+            <artifactId>xdiamond-client</artifactId>
+            <version>1.0.4</version>
         </dependency>
 `
 
